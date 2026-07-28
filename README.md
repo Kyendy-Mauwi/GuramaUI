@@ -19,3 +19,6 @@ Built with digital wellbeing at its core, the launcher encourages mindful phone 
 ## Vision
 
 Terminal Launcher reimagines the smartphone as a tool rather than a source of distraction. By replacing icons with intentional commands, it promotes focus, reduces impulsive app usage, and creates a calm, productivity-focused mobile experience.
+
+#Download link 
+https://agon-downloads-prod.s3.us-east-1.amazonaws.com/apks/176de36e-3286-48da-838e-afd6706a4999/agent_1/guramaui-agent_1.apk
